@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>工商管理专业通用平台</title>
+    <style>
+        /* 基础样式，保证页面整洁 */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 微软雅黑; }
+        body { background: #f5f5f5; padding-bottom: 30px; }
+        
+        /* 顶部标题栏 */
+        .top-bar { background: #2d3436; color: white; text-align: center; padding: 20px 0; }
+        .top-bar h1 { font-size: 28px; margin-bottom: 8px; }
+        .top-bar p { font-size: 16px; opacity: 0.9; }
+        
+        /* 导航栏 */
+        .nav { background: #636e72; padding: 12px 0; }
+        .nav ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; }
+        .nav li { margin: 0 15px; }
+        .nav a { color: white; text-decoration: none; font-size: 15px; }
+        .nav a:hover { color: #ffeaa7; }
+        
+        /* 内容容器 */
+        .container { width: 90%; max-width: 1200px; margin: 30px auto; }
+        
+        /* 内容板块 */
+        .section { background: white; padding: 25px; margin-bottom: 25px; border-radius: 8px; box-shadow: 0 2px 5px #eee; }
+        .section h2 { color: #2d3436; border-left: 4px solid #0984e3; padding-left: 12px; margin-bottom: 18px; font-size: 22px; }
+        .section ul { list-style: none; line-height: 2.2; font-size: 15px; }
+        .section li { padding-left: 20px; position: relative; }
+        .section li::before { content: "√"; color: #0984e3; position: absolute; left: 0; }
+        
+        /* 发展方向网格 */
+        .career-grid { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 15px; }
+        .career-item { flex: 1; min-width: 200px; background: #f8f9fa; padding: 18px; border-radius: 6px; }
+        .career-item h3 { color: #2d3436; margin-bottom: 10px; font-size: 18px; }
+        .career-item p { font-size: 14px; line-height: 1.8; color: #444; }
+        
+        /* 手机适配 */
+        @media (max-width: 768px) {
+            .top-bar h1 { font-size: 24px; }
+            .nav li { margin: 5px 10px; }
+            .career-grid { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部标题 -->
+    <div class="top-bar">
+        <h1>工商管理专业 - 通用学习平台</h1>
+        <p>面向全体工商学子，整合专业资源，助力学业发展</p>
+    </div>
+
+    <!-- 导航 -->
+    <div class="nav">
+        <ul>
+            <li><a href="#core">专业核心</a></li>
+            <li><a href="#skill">必备技能</a></li>
+            <li><a href="#resource">学习资源</a></li>
+            <li><a href="#career">发展方向</a></li>
+        </ul>
+    </div>
+
+    <!-- 内容区 -->
+    <div class="container">
+        <!-- 专业核心课程 -->
+        <div class="section" id="core">
+            <h2>一、专业核心课程</h2>
+            <ul>
+                <li>基础理论：管理学原理、微观经济学、宏观经济学、商务统计学</li>
+                <li>核心专业：市场营销学、人力资源管理、财务管理基础、企业战略管理</li>
+                <li>实践应用：运营管理、组织行为学、经济法、管理案例分析、ERP实训</li>
+            </ul>
+        </div>
+
+        <!-- 必备专业技能 -->
+        <div class="section" id="skill">
+            <h2>二、专业必备技能</h2>
+            <ul>
+                <li>办公技能：Excel高级函数/数据透视表、商业PPT制作、商务文书撰写</li>
+                <li>专业能力：市场调研分析、企业案例拆解、团队协作管理、资源配置规划</li>
+                <li>工具应用：基础ERP系统、思维导图工具、简单数据分析软件</li>
+                <li>软实力：商务沟通礼仪、问题解决能力、逻辑思维与决策能力</li>
+            </ul>
+        </div>
+
+        <!-- 优质学习资源 -->
+        <div class="section" id="resource">
+            <h2>三、优质学习资源</h2>
+            <ul>
+                <li>课程资源：慕课管理学/经济学课程、专业核心教材（《管理学》罗宾斯）、学术文献平台（知网、万方）</li>
+                <li>竞赛资源：全国大学生管理案例大赛、电商三创赛、企业模拟经营大赛</li>
+                <li>实践资源：企业实习招聘（国企/民企运营岗）、校园实训项目、行业调研活动</li>
+                <li>证书备考：初级会计证书、人力资源管理师（四级）、工商管理相关从业证书</li>
+            </ul>
+        </div>
+
+        <!-- 主流发展方向 -->
+        <div class="section" id="career">
+            <h2>四、主流发展方向</h2>
+            <div class="career-grid">
+                <div class="career-item">
+                    <h3>企业运营管理</h3>
+                    <p>负责企业日常运营协调、流程优化、资源整合，适配各类行业企业运营岗位。</p>
+                </div>
+                <div class="career-item">
+                    <h3>市场营销</h3>
+                    <p>涵盖市场调研、品牌推广、客户运营、营销策划，适配企业市场部、营销岗。</p>
+                </div>
+                <div class="career-item">
+                    <h3>人力资源管理</h3>
+                    <p>聚焦招聘、培训、绩效核算、薪酬管理，从事企业HR专员、人事管理相关工作。</p>
+                </div>
+                <div class="career-item">
+                    <h3>学术/创业</h3>
+                    <p>考研深造（工商管理硕士），或自主创业，依托专业知识开展创业项目。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 简单交互：导航平滑滚动 -->
+    <script>
+        document.querySelectorAll('.nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
